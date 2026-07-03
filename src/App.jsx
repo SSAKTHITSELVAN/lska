@@ -117,10 +117,10 @@ function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
         >
-          <p className="text-red-400 text-sm md:text-base uppercase tracking-[0.3em] mb-4 font-medium">Tiruppur | Since 2003</p>
+          <p className="text-red-400 text-sm md:text-base uppercase tracking-[0.3em] mb-4 font-medium">Tiruppur | Since 2003 | Regd. 156/2015 — All India Federation</p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
             Legendary Shaolin<br />
-            <span className="text-red-500">Kumpu Academy</span>
+            <span className="text-red-500">Kung-Fu Academy</span>
           </h1>
           <p className="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed">
             Empowering students through traditional martial arts, self-defence, discipline, and holistic development for over two decades.
@@ -583,7 +583,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div>
             <p className="text-xl font-bold"><span className="text-red-500">LSKA</span> Academy</p>
-            <p className="text-gray-500 text-sm mt-1">Legendary Shaolin Kumpu Academy | Tiruppur | Since 2003</p>
+            <p className="text-gray-500 text-sm mt-1">Legendary Shaolin Kung-Fu Academy | Tiruppur | Since 2003 | Regd. 156/2015 — All India Federation</p>
           </div>
           <div className="flex gap-6">
             {['Home', 'About', 'Programs', 'Gallery', 'Contact'].map(link => (
@@ -595,7 +595,7 @@ function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-gray-800 text-center">
-          <p className="text-gray-600 text-sm">&copy; 2003 - 2026 Legendary Shaolin Kumpu Academy. All rights reserved.</p>
+          <p className="text-gray-600 text-sm">&copy; 2003 - 2026 Legendary Shaolin Kung-Fu Academy. All rights reserved.</p>
         </div>
 
         <div className="mt-6 pt-6 border-t border-gray-800/50">
